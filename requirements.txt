@@ -1,0 +1,9 @@
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24
+opencv-python>=4.8
+pillow>=10.0
+tqdm>=4.66
+# Optional:
+# ultralytics>=8.2  # required for interfield.detector (YOLO hand detector)
+# wandb>=0.17       # optional experiment tracking

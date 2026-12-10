@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interfield-challenge"
+version = "1.0.0"
+description = "Stereo-temporal 3D hand-object interaction-field estimation for the HANDS@ECCV 2026 SHOW3D Challenge."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Yanxi Du" }]
+dependencies = [
+  "torch>=2.1",
+  "torchvision>=0.16",
+  "numpy>=1.24",
+  "opencv-python>=4.8",
+  "pillow>=10.0",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+yolo = ["ultralytics>=8.2"]
+wandb = ["wandb>=0.17"]
+all = ["ultralytics>=8.2", "wandb>=0.17"]
+
+[project.scripts]
+interfield-train = "interfield.train:main"
+interfield-predict = "interfield.predict:main"
+interfield-detector = "interfield.detector:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

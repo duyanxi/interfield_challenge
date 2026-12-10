@@ -1,0 +1,50 @@
+# Python caches, build artifacts, and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local datasets, extracted frames, and media
+data/
+datasets/
+frames*/
+**/*.mp4
+**/*.mov
+**/*.avi
+**/*.mkv
+
+# Checkpoints, predictions, and experiment outputs
+checkpoints/
+outputs/
+runs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.log
+*.out
+predictions*.jsonl
+predictions*.zip
+**/predictions*.jsonl
+**/predictions*.zip
+**/hand_boxes*.jsonl
+**/*.cache
